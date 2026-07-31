@@ -240,7 +240,7 @@ The website is responsive and designed for:
 
 **1. Clone the repository**
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/rutupatil34/SkyMart.git
 ```
 
 **2. Open the project directory**
@@ -332,7 +332,7 @@ Some features that can be added in the future:
 
 ## 👨‍💻 Author
 
-GitHub: 
+GitHub: https://github.com/rutupatil34
 
 ---
 
